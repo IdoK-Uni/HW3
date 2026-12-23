@@ -61,7 +61,7 @@ public class Polynomial {
 	 * @pre: n >= 0
 	 */
 	public void setCoefficient(int n, double c) {
-		if (n>this.coefficients.length){
+		if (n>=this.coefficients.length){
 			double[] Bigco = new double[n+1];
 			for (int i=0; i<this.coefficients.length; i++){
 				Bigco[i] = this.coefficients[i];
